@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.h5
+chest_xray/
+evaluation.json
+.venv/

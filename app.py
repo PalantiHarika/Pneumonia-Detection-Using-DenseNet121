@@ -14,6 +14,12 @@ def get_model():
 
 
 file = st.file_uploader("Choose a chest X-ray", type=["jpg", "jpeg", "png"])
+from pathlib import Path
+
+if not Path("pneumonia_model.h5").is_file():
+    st.info("Model weights are not included. Place the trained pneumonia_model.h5 in the project folder to enable the classroom demo.")
+    st.stop()
+
 if file:
     xray = Image.open(file).convert("RGB")
     st.image(xray, width=350)
@@ -23,4 +29,4 @@ if file:
     chance = float(get_model().predict(pixels[None])[0][0])
 
     st.subheader("Pneumonia" if chance > 0.5 else "Normal")
-    st.write(f"Chance of pneumonia: {chance:.0%}")
+    st.write(f"Model output score: {chance:.3f}. This is not a clinical probability.")

@@ -49,3 +49,13 @@ Only the training images are augmented. The validation and test images are just 
 **Built with:** Python, TensorFlow, Keras, NumPy, Scikit-learn, Matplotlib
 
 **Team:** Jampala Manasa, Kanugula Venkata Dyuthisri, Koya Amrutha and Palanti Harika, guided by Nagababu Pachhala
+
+## Exporting test results
+
+Use Python 3.10+ with TensorFlow and scikit-learn. Supply your own trained single-output model and held-out test directory containing NORMAL and PNEUMONIA subfolders.
+
+```sh
+python evaluate.py --model pneumonia_model.h5 --test-dir chest_xray/test --output evaluation.json
+```
+
+Rows are true labels and columns are predictions, in NORMAL then PNEUMONIA order. Scores above 0.5 count as positive. The JSON includes class metrics, sensitivity and specificity. The notebook result above is historical. Run `python -m pytest test_evaluate.py` with pytest installed to check the arithmetic using synthetic examples without TensorFlow.
