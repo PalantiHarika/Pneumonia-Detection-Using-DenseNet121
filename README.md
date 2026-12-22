@@ -1,5 +1,9 @@
 # Pneumonia Detection Using DenseNet121
 
+[Open Classification report on GitHub Pages](https://palantiharika.github.io/Pneumonia-Detection-Using-DenseNet121/)
+
+Inspect an evaluation.json file from the DenseNet121 project or enter a confusion matrix. This educational calculator accepts counts only. It does not diagnose patients.
+
 A deep learning model that looks at a chest X-ray and predicts **pneumonia** or **normal**. This was a four-person college team project at Vasireddy Venkatadri Institute of Technology.
 
 > This is a student project for learning. It is not a medical tool and must not be used for diagnosis.
