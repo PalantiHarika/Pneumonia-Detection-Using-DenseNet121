@@ -1,4 +1,8 @@
+![Pneumonia Detection](docs/banner.svg)
+
 # Pneumonia Detection Using DenseNet121
+
+**[Try the live demo](https://palantiharika.github.io/ai/demos/xray.html)** · [Portfolio](https://palantiharika.github.io/ai/)
 
 [Open Classification report on GitHub Pages](https://palantiharika.github.io/Pneumonia-Detection-Using-DenseNet121/)
 
